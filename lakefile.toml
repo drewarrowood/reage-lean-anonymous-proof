@@ -1,0 +1,6 @@
+name = "anonymous_proof"
+version = "0.1.0"
+defaultTargets = ["AnonymousProof"]
+
+[[lean_lib]]
+name = "AnonymousProof"
